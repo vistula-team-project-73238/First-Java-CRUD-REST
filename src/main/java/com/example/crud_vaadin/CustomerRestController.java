@@ -17,6 +17,13 @@ public class CustomerRestController {
         this.repository = repository;
     }
 
+    @GetMapping("/statistics")
+public java.util.Map<String, Object> statistics() {
+    return java.util.Map.of(
+            "totalCustomers", repository.count(),
+            "contributorStudentId", "73623");
+}
+
     @GetMapping
     public List<Customer> getAll(@RequestParam(required = false) String name) {
         if (name == null || name.isBlank()) {

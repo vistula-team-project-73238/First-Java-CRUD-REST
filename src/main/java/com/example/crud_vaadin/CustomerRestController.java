@@ -21,7 +21,7 @@ public class CustomerRestController {
 public java.util.Map<String, Object> statistics() {
     return java.util.Map.of(
             "totalCustomers", repository.count(),
-            "contributorStudentId", "THEIR_STUDENT_ID");
+            "contributorStudentId", "73623");
 }
 
     @GetMapping
